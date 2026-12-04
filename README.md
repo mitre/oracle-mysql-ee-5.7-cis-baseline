@@ -1,6 +1,6 @@
 # oracle-mysql-ee-5.7-cis-baseline
 
-InSpec profile to validate the secure configuration of Oracle MySQL Enterprise Edition version 5.7, against [CIS](https://www.cisecurity.org/cis-benchmarks/)'s Oracle MySQL Enterprise Edition 5.7 CIS Benchmark.
+InSpec profile with tests mapped to the [CIS Oracle MySQL Enterprise Edition 5.7 Benchmark](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 #### Container-Ready: Profile updated to adapt checks when the running against a containerized instance of MySQL, based on reference container: (docker pull registry1.dso.mil/ironbank/opensource/mysql/mysql-5.7:5.7.35)
 
